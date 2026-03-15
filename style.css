@@ -1,0 +1,1042 @@
+ /* Reset margin for all elements */
+* {
+    margin: 0;    
+}
+
+/* Basic styling for the body */
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: black;
+    color: white;
+    position: relative;
+    
+}
+/*this code is to add a smoke red on top of the black background. */
+body::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: url('assets/smokered.jpg') no-repeat center center;
+    background-size: cover;
+    opacity: 0.15;  
+    pointer-events: none; /* Prevents interaction with the image */
+    z-index: 2; /* Positioned above content but below text */
+}
+ 
+
+
+/* Styling for paragraphs inside the #my_projects section */
+#my_projects p {
+    color: rgb(239, 239, 239); 
+    background-color: rgb(6, 6, 6); /*  dark background for paragraphs */
+}
+
+/* Header styling */
+header {
+    text-align: center; /* Center-aligns content in header */
+    background-color: black; /* Matches the body background color */
+    position: fixed; /* Keeps the header at the top of the viewport */
+    width: 100%;  
+    display: flex;  
+    justify-content: space-between;  
+    z-index: 1;  
+}
+
+/* Navigation bar styling */
+nav {
+    display: flex;  
+    align-items: center;  
+    width: 100%;  
+}
+
+/* Logo styling inside navigation */
+nav h1 {
+    color: #a37df5ad;  
+    font-size: 2em;  
+    margin-left: 2px;  
+    padding-left: 1em;  
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;  
+    margin: 0;  
+}
+
+/* Navigation list styling */
+nav ul {
+    list-style: none; 
+    padding: 0;  
+    margin: 0 auto;  
+    margin-top: 2em; 
+    margin-bottom: 3px;  
+}
+
+/* Navigation list items styling */
+nav ul li {
+    display: inline;  
+    margin-right: 15px; 
+    padding: 4em;  
+}
+
+/* Navigation links styling */
+nav ul li a {
+    color: rgb(255, 255, 255);  
+    text-decoration: none;  
+    font-size: 1em;  
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; 
+}
+
+/* Button styling inside navigation */
+nav button {
+    background: linear-gradient(to bottom, #a37df5ad, #7072ee); /* Gradient background for buttons */
+    margin-right: 2em; 
+}
+
+/* Hover effect for navigation links */
+nav ul li a {
+    position: relative; /* Allows positioning of pseudo-elements */
+}
+  
+nav ul li a:hover::after {
+    content: "";  
+    position: absolute; /* Positions the pseudo-element absolutely */
+    left: 0;  
+    bottom: -2px;  
+    width: 0; /* Starts with zero width */
+    height: 1px; /* Thin underline */
+    background-color: rgb(132,112, 255); /* Purple color for underline */
+    animation: grow-underline 0.7s forwards; /* Animation for the underline effect */
+}
+
+/* Active link styling */
+nav ul li a.active {
+    border-bottom: 2px solid rgb(132,112, 255); /* Adds a solid purple underline to the active link */
+}
+
+/* Keyframes for the underline animation */
+@keyframes grow-underline {
+    0% {
+        width: 0; /* Starts with zero width */
+    }
+    100% {
+        width: 100%; /* Grows to full width */
+    }
+}
+
+/* Styling for .tops class */
+.tops {
+    text-align: center;  
+    padding: 20px;  
+    padding-bottom: 60px; 
+}
+
+/* Specific styling for .tops class in .home_page */
+.home_page .tops {
+    text-align: center; /* Keeps text centered */
+    padding: 20px; 
+    padding-bottom: 10px;  
+    display: flex; /* Uses flexbox for layout */
+}
+ /* General styles for .t1 and .t2 elements */
+.t1, .t2 {
+    width: 50%; /* Makes both elements half the width of their container */
+    margin: 2em; 
+    margin-top: 5em;  
+    border-radius: 10px; /* Rounded corners */
+}
+
+/* Specific styles for .t1 */
+.t1 {
+    background-color: black;  
+}
+
+/* Specific styles for .t2 */
+.t2 {
+    background-color: rgb(0, 0, 0);  
+    transform: rotate(10deg); /* Rotates the element by 10 degrees  */
+    transition: transform 0.3s ease; /* Smooth transition for rotation */
+}
+
+/* Hover effect for .t2 */
+.t2:hover {
+    transform: rotate(0deg); /* Resets rotation on hover */
+}
+
+/* Styling for headings in .tops */
+.tops h2, .tops h3 {
+    margin: 10px 0; 
+    text-align: left;  
+}
+
+/* Styling for h2 inside .tops */
+.tops h2 {
+    color: rgb(231, 227, 221);  
+    width: 100%;  
+    margin: 2%; 
+    margin-top: 2em; 
+    font-family: 'Arial Narrow';  
+    font-size: 1.5em;  
+}
+
+/* Styling for h3 inside .tops */
+.tops h3 {
+    font-family: 'Arial Narrow';  
+    font-size: 1.2em;   
+    color: rgb(138, 213, 241);  
+    width: 100%;  
+    margin: 2%;  
+    margin-top: 2em;  
+}
+
+/* Styling for paragraphs inside .tops */
+.tops p {
+    background-color: black;  
+    color: #f2e8c4;  
+}
+
+/* Styling for images inside .tops */
+.tops img {
+    border: rgb(132, 112, 255) 1px solid; /* Purple border around the image */
+    width: 70%; /* Sets width of the image */
+    height: auto; /* Maintains aspect ratio */
+    margin-top: 8%;  
+    border-radius: 5em; /* Rounded corners for the image */
+}
+
+/* Styling for .introduction section */
+.introduction {
+    text-align: left;  
+    margin-left: 2%;  
+}
+
+/* Styling for the video*/
+.vid video {
+    width: 70%;  
+    height: auto;  
+    margin: auto; 
+    border-radius: 10px; /* Rounded corners for the video */
+    display: block; /* Makes the video a block element */
+    box-shadow: 0 4px 8px rgba(134, 18, 18); /* Shadow effect around the video */
+    margin-top: 0; 
+    margin-bottom: 8em;  
+}
+
+/* Styling for the #port_heading section */
+#port_heading {
+    margin-top: 0;  
+    text-align: center;  
+}
+
+/* Styling for h2 inside #port_heading */
+#port_heading h2 {
+    font-size: 1.5em; 
+    color: rgb(239, 239, 239); 
+    background-color: rgba(0, 0, 0, 0.5); /* Semi-transparent black background */
+    padding: 10px;  
+    border-radius: 10px; /* Rounded corners for the background */
+}
+
+/* Styling for the #my_projects section */
+#my_projects {
+    margin: 40px auto; 
+    max-width: 900px;  
+    padding-top: 2em;  
+    margin-bottom: 6em;  
+}
+
+/* Styles for project section h1 */
+#my_projects h1 {
+    text-align: center;  
+    font-size: 2.5em; 
+}
+
+/* Styles for sub-headers in the projects section */
+#my_projects h2 {
+    font-size: 1.8em; 
+    color: #fff;  
+    background-color: rgba(0, 0, 0, 0.7); /* Semi-transparent black background */
+    padding: 10px;  
+    border-radius: 10px; /* Rounds the corners */
+}
+
+/* Styles for project images in the projects section */
+#my_projects .proj_images img {
+    width: 20em; 
+    height: auto; 
+    margin: 10px;  
+    border-radius: 10px; /* Rounds the corners */
+    margin-left: 9em;  
+}
+
+/* Styles for paragraphs in the projects section */
+#my_projects p {
+    font-size: 1.2em;  
+    color: rgb(239, 239, 239); 
+}
+
+/* Styles for unordered lists in the projects section */
+#my_projects ul {
+    list-style-type: square; /* Sets list item style to square bullets */
+    margin-left: 20px; 
+    font-size: 1.2em;  
+}
+
+/* Styles for links in the projects section */
+#my_projects a {
+    display: inline-block;  
+    margin-top: 10px; 
+    color: #f0f0f0; 
+    text-decoration: none; /* Removes underline */
+    background-color: rgba(0, 0, 0, 0.7); /* Semi-transparent black background */
+    padding: 10px;  
+    border-radius: 5px; 
+}
+
+/* Hover effect for links in the projects section */
+#my_projects a:hover {
+    background-color: rgba(0, 0, 0, 0.9); 
+}
+
+/* Styles for individual project containers */
+#my_projects .proj_1, .proj_2, .proj_3 {
+    border: 4px rgb(132,112, 255) solid;  
+    margin-bottom: 4em; 
+}
+
+/* Styles for the CV body section */
+.CV_BODY {
+    background: linear-gradient(to right, #020202ad, #3c2c2c); /* Gradient background */
+    color: rgb(233, 231, 231); 
+    width: 80%;  
+    margin: auto;  
+    border: rgb(132, 112, 255) 3px solid;   
+    padding-bottom: 3em; 
+    margin-bottom: 4em;  
+    margin-top: 4em; 
+    box-shadow: 0 4px 20px hsla(0, 73%, 50%, 0.5); /* Subtle shadow for depth */
+}
+
+/* Styles for h1 in the CV body section */
+.CV_BODY h1 {
+    text-align: center; 
+    text-decoration: underline; /* Underlines the text */
+}
+
+/* Styles for paragraphs in the CV body section */
+.CV_BODY p {
+    background-color: rgb(255, 248, 220, 0); 
+    color: rgb(211, 206, 206);  
+    padding: 2em;
+}
+/* Styles for the About Me container */
+#AboutMe_container {
+    color: white; 
+    background: linear-gradient(to right, #020202ad, #3c2c2c); /* Gradient background */
+    padding: 2em;   
+    width: 80%;  
+    margin: auto;  
+    margin-bottom: 5em; 
+    margin-top: 3em;  
+    border: 3px solid rgb(132, 112, 255); 
+    border-radius: 10px; /* Rounded corners */
+    box-shadow: 0 4px 20px hsla(0, 73%, 50%, 0.5); /* Subtle shadow for depth */
+}
+
+/* Styles for paragraphs inside the About Me container */
+.AboutMe_container p {
+    color: rgb(240, 234, 234);  
+    line-height: 1.6; /* Improved line spacing for readability */
+    margin-bottom: 1.5em; /* Space between paragraphs */
+}
+
+/* Styles for the About Me section header */
+#AboutMe_container h1 {
+    text-align: center;  
+    text-decoration: underline;  
+    color: rgb(168, 203, 9); /* Change header color for emphasis */
+    margin-bottom: 1em; /* Space below headers */
+}
+
+/* Styles for lists in the About Me container */
+#AboutMe_container ul {
+    list-style-type: disc; /* Default bullet points */
+    padding-left: 20px; /* Indentation for list items */
+}
+
+/* Styles for links in the About Me container */
+#AboutMe_container a {
+    color: rgb(132, 112, 255); /* Link color */
+    text-decoration: none; /* Remove underline */
+}
+
+#AboutMe_container a:hover {
+    text-decoration: underline; /* Underline on hover for better UX */
+}
+
+/* Styles for  the links inside the conclude section */
+#conclude_am a {
+    color: cornflowerblue;  
+}
+
+/* Styles for the contact page container */
+#contact_page {
+    width: 80%;  
+    margin: auto;  
+    margin-bottom: 3em;  
+    padding-bottom: 3em;  
+    text-align: center; 
+    padding: 20px;  
+    display: flex; 
+}
+
+/* Styles for the send button */
+#send_btn {
+    width: 25%;  
+    margin: auto; /* Centers the button */
+}
+
+/* Shared styles for .c1 and .c2 containers */
+.c1, .c2 {
+    margin: 2em;  
+    margin-top: 5em;  
+}
+
+/* Styles for the first content block (c1) */
+.c1 {
+    width: 70%; /* Sets the width to 70% */
+    background-color: black; /* Sets background color to black */
+}
+
+/* Styles for the heading inside c1 */
+.c1 h2 {
+    font-size: 2em; 
+    font-weight: bold; 
+    background: linear-gradient(to right, purple, #9884fe); /* Gradient background for text */
+    -webkit-background-clip: text; /* Applies background clip for WebKit browsers */
+    -moz-background-clip: text; /* Applies background clip for Mozilla browsers */
+    background-clip: text; /* Clips the background to the text */
+    -webkit-text-fill-color: transparent; /* Makes the text transparent in WebKit */
+    -moz-text-fill-color: transparent; /* Makes the text transparent in Mozilla */
+}
+
+/* Styles for the second content block (c2) */
+.c2 {
+    background: black;  
+    padding: 4em;  
+    border: 0; /* Removes border */
+    width: 30%;  
+}
+
+/* Styles for the list of icons */
+.icon-list {
+    list-style-type: none; /* Removes bullets from the list */
+    padding: 0;  
+    margin: 0; 
+}
+
+/* Styles for each list item in the icon list */
+.icon-list li {
+    display: flex; /* Uses flexbox to align items */
+    align-items: center; /* Vertically aligns items */
+    margin-bottom: 10px; 
+}
+
+/* Styles for icons */
+.icon {
+    width: 30px;  
+    height: 30px;  
+    margin-right: 10px;  
+}
+
+/* Styles for the container holding text next to icons */
+.text-container {
+    display: flex; /* Uses flexbox layout */
+    flex-direction: column; /* Arranges items in a column */
+}
+
+/* Styles for labels inside the text container */
+.label {
+    font-weight: bold; /* Makes text bold */
+    font-size: 1rem; 
+    display: flex; 
+
+    justify-content: space-between; /* Distributes space evenly between elements */
+}
+
+/* Styles for data (values) next to labels */
+.data {
+    font-size: 1rem; 
+    margin-left: auto; 
+    color: #666;  
+}
+
+/* Styles for the contact form h3 */
+.contact_form h3 {
+    text-align: center;  
+    color: black;  
+}
+
+/* Styles for the contact form container */
+.contact_form {
+    width: 70%;  
+    border: 5px silver solid; /* Silver border */
+    margin: 0 auto; 
+    padding: 20px; 
+    margin-top: 10px;  
+    border-radius: 8px; /* Rounds the corners */
+    background-color: rgb(33, 32, 32); /* Dark background color */
+    font-family: Arial, sans-serif;  
+}
+ 
+/* Styles for form elements */
+form {
+    display: flex;  
+    flex-direction: column;  
+}
+
+/* Styles for form labels */
+label {
+    margin-bottom: 8px; 
+    font-weight: bold;  
+    color: #060101;  
+}
+
+/* Styles for text and email inputs, and textareas */
+input[type="text"],
+input[type="email"],
+textarea {
+    padding: 10px;  
+    margin-bottom: 15px;  
+    background-color: rgb(12, 11, 11); 
+    color: green; 
+    font-family: 'Lucida Sans', sans-serif;  
+    border: 1px solid #ccc; /* Light gray border */
+    border-radius: 4px; /* Rounds the corners */
+    font-size: 16px; 
+    width: 100%; /* Makes input fields full width */
+    box-sizing: border-box;  
+}
+
+/* Sets height for textarea */
+textarea {
+    height: 6em; 
+}
+
+/* Styles for buttons */
+button {
+    padding: 10px 15px; 
+    background-color: #007bff; /* Sets background color */
+    color: white; 
+    border: none;  
+    border-radius: 4px; /* Rounds the corners */
+    cursor: pointer; /* Changes cursor to pointer */
+    font-size: 16px;  
+    transition: background-color 0.3s ease; /* Adds transition for background color on hover */
+}
+
+/* Hover effect for buttons */
+button:hover {
+    background-color: #0056b3; /* Changes background color on hover */
+}
+ 
+/* Footer styles */
+footer {
+    position: fixed; /* Ensures footer stays at the bottom of the page */
+    bottom: 0;
+    width: 100%;  
+    color: wheat; 
+    padding-bottom: 0;
+    margin-bottom: 0;
+    padding-top: 1em;  
+    text-align: center;  
+    background-color: black;  
+    z-index: 1000; /* Ensures footer stays above other content */
+}
+
+/* Keyframes for moving text animation in the footer */
+@keyframes move {
+    0% { transform: translateX(100%); } /* Starts text offscreen to the right */
+    100% { transform: translateX(-100%); } /* Moves text to offscreen left */
+}
+
+/* Moving line style in the footer */
+footer .moving_line {
+    overflow: hidden;  /* Hides any text that moves outside the container */
+    white-space: nowrap; /* Ensures text stays on one line */
+}
+
+/* Style for the moving paragraph inside the moving line */
+footer .moving_line p {
+    animation: move 30s linear infinite; /* Continuous scrolling animation for the text */
+    white-space: nowrap; /* Keeps the text in a single line */
+    margin: 0; 
+    font-size: large;  
+    font-family: 'Times New Roman', Times, serif;  
+    font: bold;  
+    color: white;  
+    padding-bottom: 1em; 
+}
+
+/* Footer copyright text styles */
+footer .copyrights p {
+    font-family: Arial, Helvetica, sans-serif;  
+    background-color: black; /* Black background for copyright section */
+    color: white;  
+}
+
+/* Error message style for the form */
+.error-message {
+    color: red;   
+    font-size: 0.875em;  
+    display: block;  /* Ensures the error message takes up full width */
+    margin-top: 0.5em; 
+}
+
+/* Media Queries for Responsive Design */
+
+/* For devices with a maximum width of 570px (mobiles) */
+@media (min-width: 320px) and (max-width: 767px) {
+    /* Center the body content on smaller screens */
+    body {
+        margin: auto; 
+    }
+
+    /* Adjust the spacing and font size for navigation links */
+    .top_banner nav ul li {
+        margin: 6px;
+        padding: 3px;
+        font-size: 10px; /* Reduce font size for mobile */
+    
+    /*the code below is to bring out the button and the brand name from the header*/
+    }
+    .top_banner button {
+        position: absolute;
+        top: calc(100%  -6px);  
+        right: 2px;
+        font-size: 14px;
+        background-color: black;
+        width: 8em; 
+        padding: 0;
+    }
+    .top_banner h1 {
+        position: absolute;
+        top: calc(100% -6px ); 
+        font-size: 14px;
+        background-color: black; 
+        left: 2px;
+    }
+
+
+    /* Decrease the heading size in the top banner for mobile */
+    .top_banner h1 {
+        font-size: 15px; /* Smaller heading size */
+    }
+
+    /* Reduce the button font size in the top banner */
+    .top_banner button {
+        font-size: 10px; /* Smaller button text */
+    }
+
+    /* Adjust the style for the "tops" section on the home page */
+    .tops {
+        font-size: 8px; /* Reduce font size */
+        text-align: center; /* Center the text */
+        padding: 20px;
+        padding-bottom: 10px;
+        display: block; /* Block-level display for better alignment */
+    }
+
+    /* Adjust the padding for navigation links on mobile */
+    nav ul li {
+        padding: 2em;
+    }
+
+    /* Adjust the styles for the home page's tops content */
+    .home_page .tops {
+        text-align: center; 
+        padding: 20px;
+        padding-bottom: 10px;
+        display: block; /* Display as block for proper structure */
+    }
+
+    /* Ensure full width for the t1 container on mobile */
+    .t1 {
+        width: 100%;
+        margin: auto;
+        margin-top: 7em;  
+    }
+
+    /* Center align the headings inside the t1 section */
+    .t1 h2, .t1 h3 {
+        text-align: center;
+        margin: auto;
+        margin-bottom: 0.7em;  
+    }
+
+    /* Set t2 container width to 50% on mobile */
+    .t2 {
+        width: 50%; /* Half width on mobile */
+        margin: auto;
+        margin-top: 3em;  
+        border: 0;
+        background: black; 
+    }
+
+    /* Add styles for images in t2 section  */
+    .t2 img {
+        border: 1px purple solid; /* Purple border */
+        border-radius: 50%; /* Circular image */
+    }
+    
+    
+    /* Adjust paragraph font size inside the introduction */
+    .introduction p {
+        font-size: 11px; /* Small font size */
+    }
+
+    /* Style for the portfolio heading */
+    #port_heading {
+        padding: 0 15px;
+        font-size: 10px; /* Small font size for headings */
+    }
+
+    /* Style for the "my projects" section */
+    #my_projects {
+        padding: 0 15px;
+        font-size: 10px; /* Small font size for the project section */
+    }
+
+    /* Headings inside the "my projects" section */
+    #my_projects h1, #my_projects h2 {
+        font-size: 1.2em;  
+    }
+
+    /* Styling for the project images container */
+    #my_projects .proj_images {
+        display: flex;
+        flex-direction: row;  /* Images aligned in a row */
+        justify-content: flex-start; /* Align images to the start */
+        align-items: center; /* Center align vertically */
+    }
+
+    /* Adjust the size and margin for the images */
+    #my_projects .proj_images img {
+        width: 30%;  
+        margin-left: 1.5%; /* Add spacing between images */
+    }
+
+    /* Margin adjustment for the CV body section */
+    .CV_BODY {
+        margin-bottom: 4em;  
+    }
+
+    /* Adjust heading size for CV body */
+    .CV_BODY h1 {
+        font-size: 20px;  
+    }
+
+    /* Adjust font size for paragraphs and list items in CV body */
+    .CV_BODY p, .CV_BODY li {
+        font-size: 12px;  
+    }
+
+    /* Style for paragraphs and list items inside the About Me container */
+    #AboutMe_container p, #AboutMe_container li {
+        font-size: 11px; /* Set smaller font size */
+    }
+
+    /* Heading size adjustment for About Me container */
+    #AboutMe_container h1 {
+        font-size: 16px;  
+    }
+
+    /* Ensure contact page is displayed as a block */
+    #contact_page {
+        display: block;  
+    }
+
+    /* Style for the first contact section */
+    .c1 {
+        width: 100%; /* Full width for mobile */
+        margin: auto;
+        margin-top: 3em;  
+    }
+
+    /* Heading size adjustment for contact section */
+    .c1 h2 {
+        font-size: 1.5em;  
+    }
+
+    /* Style for the second contact section */
+    .c2 {
+        width: 100%;  
+        padding: 10px; 
+        margin: auto;  
+    }
+
+    /* Adjust size for icons */
+    .icon {
+        width: 20px;
+        height: 20px;  
+    }
+
+    /* Label and data text styling */
+    .label, .data {
+        font-size: 0.8rem;  
+    }
+
+    /* Input and textarea styling */
+    input[type="text"],
+    input[type="email"],
+    textarea {
+        font-size: 10px;
+    }
+
+     
+    textarea {
+        height: 4em;  
+    }
+
+    /* Button styling */
+    button {
+        padding: 10px 15px; 
+        background-color: #368dea;  
+        color: white;  
+        border: none;  
+        border-radius: 4px; /* Add rounded corners */
+        cursor: pointer; /* Pointer cursor for buttons */
+        font-size: 12px;  
+        transition: background-color 0.3s ease; /* Smooth background color transition on hover */
+    }
+
+    /* Footer moving line paragraph font size */
+    footer .moving_line p {
+        font-size: small; /* Set small font size for footer */
+    }
+}
+ /* tablets , responsive design for tablets */
+@media (min-width: 571px) and (max-width: 1010px) {
+    body {
+        margin: auto;  
+    }
+
+    .top_banner nav ul li {
+        margin: 6px;
+        padding: 3px;
+        font-size: 15px; 
+    }
+    
+    .top_banner h1 {
+        font-size: 18px;  
+    }
+
+    .top_banner button {
+        font-size: 10px;  
+    }
+
+    .tops {
+        font-size: 12px;
+        text-align: center;
+        padding: 20px;
+        padding-bottom: 10px; 
+        display: block;
+    }
+
+    .home_page .tops {
+        text-align: center;
+        padding: 20px;
+        padding-bottom: 10px;
+        display: block;
+    }
+
+    .t1 {
+        width: 100%;
+        margin: auto;
+        margin-top: 7em;  
+    }
+
+    .t1 h2, .t1 h3 {
+        text-align: center;
+        margin: auto;
+        margin-bottom: 1em;  
+    }
+
+    .t2 {
+        width: 50%;
+        margin: auto;
+        margin-top: 3em;
+        border: 0;
+        background: black;
+    }
+
+    .t2 img {
+        border: 1px purple solid;
+        border-radius: 50%; /* Circular images */
+    }
+
+    .introduction p {
+        font-size: 14px; 
+    }
+
+    #port_heading, #my_projects {
+        padding: 0 15px;
+        font-size: 10px;  
+    }
+
+    #my_projects h1, #my_projects h2 {
+        font-size: 1.2em;
+    }
+
+    #my_projects .proj_images {
+        display: flex;
+        flex-direction: row;
+        justify-content: flex-start;
+        align-items: center;
+    }
+
+    #my_projects .proj_images img {
+        width: 30%;
+        margin-left: 1.8%; 
+    }
+
+    .CV_BODY {
+        margin-bottom: 4em;  
+    }
+
+    .CV_BODY h1 {
+        font-size: 23px;
+    }
+
+    .CV_BODY p, .CV_BODY li {
+        font-size: 13px; 
+    }
+
+    #AboutMe_container p, #AboutMe_container li {
+        font-size: 13px;
+    }
+
+    #AboutMe_container h1 {
+        font-size: 23px;  
+    }
+
+    #contact_page {
+        display: block;
+    }
+
+    .c1 {
+        width: 100%;
+        margin: auto;
+        margin-top: 3em; 
+    }
+
+    .c1 h2 {
+        font-size: 1.5em;
+    }
+
+    .c2 {
+        width: 100%;
+        padding: 10px;
+        margin: auto;
+    }
+
+    .icon {
+        width: 20px;
+        height: 20px;  
+    }
+
+    .label, .data {
+        font-size: 0.8rem; 
+    }
+
+    input[type="text"],
+    input[type="email"],
+    textarea {
+        font-size: 10px;  
+    }
+
+    textarea {
+        height: 4em;
+    }
+
+    button {
+        padding: 10px 15px;
+        background-color: #007bff;
+        color: white;
+        border: none;
+        border-radius: 4px;
+        cursor: pointer;
+        font-size: 12px;
+        transition: background-color 0.3s ease;  
+    }
+
+    footer .moving_line p {
+        font-size: small;
+    }
+}
+
+/*  Responsive Design for desktops */
+@media (min-width: 1011px) {
+    body {
+        margin: auto; /* Centers body content */
+    }
+
+    body p {
+        font-size: 15px; /* Standard font size for paragraphs */
+    }
+
+    nav ul li {
+        margin: 10px;
+        padding: 25px;
+        font-size: 20px; /* Larger font size for navigation links */
+    }
+
+    .tops {
+        font-size: 15px; /* Standard font size for tops section */
+    }
+
+    /* Adjust heading and paragraph sizes in sections */
+    .educational_background h3, .introduction h3 {
+        width: 20em;
+        font-size: 25px;
+    }
+
+    .educational_background p, .introduction p , .educational_background li, .thanks_giving p {
+        font-size: 15px;
+    }
+
+    #port_heading {
+        padding: 0 15px;
+        font-size: 15px;
+    }
+
+    #my_projects {
+        padding: 0 15px;
+        font-size: 15px;
+    }
+
+    #my_projects h1, #my_projects h2 {
+        font-size: 2em; /* Larger font for project headings */
+    }
+
+    #my_projects .proj_images {
+        display: flex;
+        flex-direction: row;
+        justify-content: flex-start;
+        align-items: center;
+    }
+
+    #my_projects .proj_images img {
+        width: 30%;
+        margin-left: 2%; /* Adds space between project images */
+    }
+
+    .t2 button {
+        width: 15em;
+        font-size: 15px;  
+    }
+
+    footer .moving_line p {
+        font-size: medium;  
+    }
+}
